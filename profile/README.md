@@ -46,6 +46,6 @@ An index of creators and affiliates ranked by fit with your program, a public di
 
 <div align="center">
 
-**[getaff.org](https://www.getaff.org)** · [Pricing](https://www.getaff.org/en/pricing) · [Directory](https://www.getaff.org/en/directory) · [API & MCP](https://www.getaff.org/en/docs) · [LinkedIn](https://www.linkedin.com/company/getaff/) · [YouTube](https://www.youtube.com/@getaff_org) · [Pinterest](https://www.pinterest.com/getaff_org/)
+**[getaff.org](https://www.getaff.org)** · [Pricing](https://www.getaff.org/en/pricing) · [Directory](https://www.getaff.org/en/directory) · [API & MCP](https://www.getaff.org/en/docs) · [LinkedIn](https://www.linkedin.com/company/getaff/) · [Facebook](https://www.facebook.com/profile.php?id=61597732717512) · [YouTube](https://www.youtube.com/@getaff_org) · [Pinterest](https://www.pinterest.com/getaff_org/)
 
 </div>
